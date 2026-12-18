@@ -1,0 +1,4 @@
+CLASS TIMETABLE
+Monday 09:00 AM - Data Structures and Algorithms (Room 304)
+Tuesday 10:00 AM - Operating Systems Lab (Lab 2)
+Wednesday 11:00 AM - Artificial Intelligence Lecture
